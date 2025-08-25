@@ -1,0 +1,12 @@
+name: Pitch_Movement_Clock_App
+title: Pitch_Movement_Clock_App
+username: danny-bussone
+account: danny-bussone
+server: shinyapps.io
+hostUrl: https://api.shinyapps.io/v1
+appId: 15259331
+bundleId: 10813860
+url: https://danny-bussone.shinyapps.io/Pitch_Movement_Clock_App/
+version: 1
+asMultiple: FALSE
+asStatic: FALSE
